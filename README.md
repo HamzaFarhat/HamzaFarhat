@@ -7,7 +7,7 @@
    
 🌱 ***I’m currently learning:***
 - Islam, Health (Mental & Physical)
-- History & AI
+- History, AI & Palestine
 
 👯 **I’m building on:** 
 - AI strategy for every Industry

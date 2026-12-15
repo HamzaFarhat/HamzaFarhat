@@ -10,13 +10,7 @@
 - History, AI & Palestine
 
 👯 **I’m building on:** 
-- AI strategy for every Industry
-- [247 Labs](https://247labs.com)
-- [mv1.ca](https://www.mv1.ca/) 
-- muzzeats.com
-- muzzifi.com
-- voice AI.
-- Building as many software products and services
+- Building as many software products 
 
 👯 ***Volunteering at:*** [MAX Aspire](https://aspire.onemax.org/)
 - 📫 ***Reach me at:*** LinkedIn, IG:hamzas.ca

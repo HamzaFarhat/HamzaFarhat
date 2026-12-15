@@ -13,7 +13,7 @@
 - Building as many software products 
 
 👯 ***Volunteering at:*** [MAX Aspire](https://aspire.onemax.org/)
-- 📫 ***Reach me at:*** LinkedIn, IG:hamzas.ca
+- 📫 ***Reach me at:*** LinkedIn
 - ⚡ ***Fun fact:*** I have traveled to countries in Western Europe, Asia, and the Middle East. Looking forward to more adventures
 
 Some Cool Projects using AI:
